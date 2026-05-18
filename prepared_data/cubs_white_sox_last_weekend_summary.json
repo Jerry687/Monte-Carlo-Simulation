@@ -1,0 +1,19 @@
+{
+  "series_games": 3,
+  "teams": {
+    "CHC": {
+      "games": 3,
+      "wins": 1,
+      "runs_per_game": 7.0,
+      "hits_per_game": 10.333,
+      "errors_per_game": 0.333
+    },
+    "CWS": {
+      "games": 3,
+      "wins": 2,
+      "runs_per_game": 7.333,
+      "hits_per_game": 9.333,
+      "errors_per_game": 0.667
+    }
+  }
+}
