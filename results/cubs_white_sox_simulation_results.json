@@ -1,0 +1,139 @@
+{
+  "input_games": 3,
+  "simulations": 10000,
+  "seed": 42,
+  "run_rate_assumptions": {
+    "Chicago Cubs": 7.058,
+    "Chicago White Sox": 7.275
+  },
+  "win_probabilities": {
+    "Chicago Cubs": 0.4781,
+    "Chicago White Sox": 0.5219
+  },
+  "average_simulated_runs": {
+    "Chicago Cubs": 7.08,
+    "Chicago White Sox": 7.308
+  },
+  "most_common_scores": [
+    {
+      "cubs_runs": 7,
+      "white_sox_runs": 6,
+      "frequency": 336,
+      "probability": 0.0336
+    },
+    {
+      "cubs_runs": 7,
+      "white_sox_runs": 8,
+      "frequency": 331,
+      "probability": 0.0331
+    },
+    {
+      "cubs_runs": 6,
+      "white_sox_runs": 7,
+      "frequency": 310,
+      "probability": 0.031
+    },
+    {
+      "cubs_runs": 8,
+      "white_sox_runs": 7,
+      "frequency": 297,
+      "probability": 0.0297
+    },
+    {
+      "cubs_runs": 6,
+      "white_sox_runs": 5,
+      "frequency": 259,
+      "probability": 0.0259
+    },
+    {
+      "cubs_runs": 5,
+      "white_sox_runs": 6,
+      "frequency": 226,
+      "probability": 0.0226
+    },
+    {
+      "cubs_runs": 8,
+      "white_sox_runs": 9,
+      "frequency": 218,
+      "probability": 0.0218
+    },
+    {
+      "cubs_runs": 6,
+      "white_sox_runs": 8,
+      "frequency": 211,
+      "probability": 0.0211
+    },
+    {
+      "cubs_runs": 9,
+      "white_sox_runs": 8,
+      "frequency": 211,
+      "probability": 0.0211
+    },
+    {
+      "cubs_runs": 5,
+      "white_sox_runs": 8,
+      "frequency": 183,
+      "probability": 0.0183
+    },
+    {
+      "cubs_runs": 8,
+      "white_sox_runs": 6,
+      "frequency": 182,
+      "probability": 0.0182
+    },
+    {
+      "cubs_runs": 5,
+      "white_sox_runs": 7,
+      "frequency": 171,
+      "probability": 0.0171
+    },
+    {
+      "cubs_runs": 6,
+      "white_sox_runs": 9,
+      "frequency": 165,
+      "probability": 0.0165
+    },
+    {
+      "cubs_runs": 9,
+      "white_sox_runs": 7,
+      "frequency": 164,
+      "probability": 0.0164
+    },
+    {
+      "cubs_runs": 7,
+      "white_sox_runs": 5,
+      "frequency": 163,
+      "probability": 0.0163
+    },
+    {
+      "cubs_runs": 7,
+      "white_sox_runs": 9,
+      "frequency": 162,
+      "probability": 0.0162
+    },
+    {
+      "cubs_runs": 8,
+      "white_sox_runs": 5,
+      "frequency": 151,
+      "probability": 0.0151
+    },
+    {
+      "cubs_runs": 10,
+      "white_sox_runs": 9,
+      "frequency": 149,
+      "probability": 0.0149
+    },
+    {
+      "cubs_runs": 5,
+      "white_sox_runs": 9,
+      "frequency": 146,
+      "probability": 0.0146
+    },
+    {
+      "cubs_runs": 5,
+      "white_sox_runs": 4,
+      "frequency": 140,
+      "probability": 0.014
+    }
+  ]
+}
