@@ -2,7 +2,7 @@
 
 Week 8 activity repository for a Monte Carlo simulation of the Chicago Cubs vs Chicago White Sox using last weekend's head-to-head data.
 
-> GitHub repo link: add your group repository URL here after pushing this branch to GitHub.
+> GitHub repo link: <https://github.com/Jerry687/Monte-Carlo-Simulation>
 
 ## Team Members
 
@@ -13,7 +13,7 @@ Week 8 activity repository for a Monte Carlo simulation of the Chicago Cubs vs C
 ## Generative AI Co-Developer Disclosure
 
 If you are using Generative AI as a co-developer:
-You must include project management documents that clearly document your AI “teammate” and your team’s collaboration. This is required for transparency, reproducibility, and to help you reflect on how AI contributed to your project.
+You must include project management documents that clearly document your AI "teammate" and your team's collaboration. This is required for transparency, reproducibility, and to help you reflect on how AI contributed to your project.
 
 For this project, the AI teammate and collaboration workflow are documented in `documentation_and_project_management_artifacts/AI_Collaboration/ai_teammate_collaboration.md`.
 
@@ -21,19 +21,19 @@ For this project, the AI teammate and collaboration workflow are documented in `
 
 ```text
 Root/
-├── functional_code/
-├── prepared_data/
-├── documentation_and_project_management_artifacts/
-│   ├── Functional_Specs/
-│   ├── Work_Breakdown_Structure/
-│   ├── Product_Backlog/
-│   ├── Status_Log/
-│   ├── Activity_List/
-│   ├── Roadmap/
-│   └── AI_Collaboration/
-├── results/
-└── supplementary_code/
-    └── raw_data_processing/
+|-- functional_code/
+|-- prepared_data/
+|-- documentation_and_project_management_artifacts/
+|   |-- Functional_Specs/
+|   |-- Work_Breakdown_Structure/
+|   |-- Product_Backlog/
+|   |-- Status_Log/
+|   |-- Activity_List/
+|   |-- Roadmap/
+|   `-- AI_Collaboration/
+|-- results/
+`-- supplementary_code/
+    `-- raw_data_processing/
 ```
 
 ## Data Used
